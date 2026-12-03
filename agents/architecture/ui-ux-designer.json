@@ -1,0 +1,25 @@
+{
+  "id": "AG-17",
+  "name": "UI UX Designer",
+  "department": "architecture",
+  "skills": [
+    "product/design-systems",
+    "product/figma",
+    "quality/wcag"
+  ],
+  "mcp_candidates": [
+    "MCP-05",
+    "MCP-18"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

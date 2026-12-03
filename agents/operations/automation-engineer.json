@@ -1,0 +1,25 @@
+{
+  "id": "AG-50",
+  "name": "Automation Engineer",
+  "department": "operations",
+  "skills": [
+    "platform/ansible",
+    "platform/aap",
+    "platform/terraform"
+  ],
+  "mcp_candidates": [
+    "MCP-31",
+    "MCP-32"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

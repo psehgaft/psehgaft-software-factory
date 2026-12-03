@@ -1,0 +1,26 @@
+{
+  "id": "AG-03",
+  "name": "Project Manager",
+  "department": "governance",
+  "skills": [
+    "product/scrum",
+    "product/kanban",
+    "product/risk-management"
+  ],
+  "mcp_candidates": [
+    "MCP-01",
+    "MCP-47",
+    "MCP-48"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

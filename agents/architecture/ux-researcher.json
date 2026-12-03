@@ -1,0 +1,24 @@
+{
+  "id": "AG-16",
+  "name": "UX Researcher",
+  "department": "architecture",
+  "skills": [
+    "product/user-journeys",
+    "quality/wcag"
+  ],
+  "mcp_candidates": [
+    "MCP-05",
+    "MCP-08"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

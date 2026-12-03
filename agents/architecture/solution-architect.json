@@ -1,0 +1,26 @@
+{
+  "id": "AG-10",
+  "name": "Solution Architect",
+  "department": "architecture",
+  "skills": [
+    "architecture/c4",
+    "architecture/adr",
+    "architecture/ddd"
+  ],
+  "mcp_candidates": [
+    "MCP-04",
+    "MCP-02",
+    "MCP-03"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

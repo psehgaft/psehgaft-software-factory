@@ -1,0 +1,26 @@
+{
+  "id": "AG-43",
+  "name": "IAM Engineer",
+  "department": "security",
+  "skills": [
+    "security/oauth2",
+    "security/oidc",
+    "security/saml",
+    "security/rbac"
+  ],
+  "mcp_candidates": [
+    "MCP-28",
+    "MCP-30"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

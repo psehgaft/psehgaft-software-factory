@@ -1,0 +1,1517 @@
+[
+  {
+    "id": "AG-01",
+    "name": "Factory Orchestrator",
+    "department": "governance",
+    "skills": [
+      "ai/agent-orchestration",
+      "ai/temporal",
+      "ai/token-budgeting"
+    ],
+    "mcp_candidates": [
+      "MCP-47",
+      "MCP-46",
+      "MCP-45",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-02",
+    "name": "Product Owner",
+    "department": "governance",
+    "skills": [
+      "product/backlog-management",
+      "product/acceptance-criteria",
+      "product/user-journeys"
+    ],
+    "mcp_candidates": [
+      "MCP-01",
+      "MCP-08",
+      "MCP-02"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-03",
+    "name": "Project Manager",
+    "department": "governance",
+    "skills": [
+      "product/scrum",
+      "product/kanban",
+      "product/risk-management"
+    ],
+    "mcp_candidates": [
+      "MCP-01",
+      "MCP-47",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-04",
+    "name": "Business Analyst",
+    "department": "governance",
+    "skills": [
+      "architecture/bpmn",
+      "architecture/uml",
+      "product/requirements-traceability"
+    ],
+    "mcp_candidates": [
+      "MCP-08",
+      "MCP-02",
+      "MCP-04"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-05",
+    "name": "Scrum Master",
+    "department": "governance",
+    "skills": [
+      "product/scrum",
+      "product/kanban"
+    ],
+    "mcp_candidates": [
+      "MCP-01",
+      "MCP-07"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-06",
+    "name": "Technical Lead",
+    "department": "governance",
+    "skills": [
+      "architecture/clean-architecture",
+      "delivery/git",
+      "product/requirements-traceability"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-12",
+      "MCP-22"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-07",
+    "name": "FinOps Manager",
+    "department": "governance",
+    "skills": [
+      "operations/finops",
+      "ai/token-budgeting"
+    ],
+    "mcp_candidates": [
+      "MCP-45",
+      "MCP-49"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-08",
+    "name": "Governance Auditor",
+    "department": "governance",
+    "skills": [
+      "product/risk-management",
+      "security/iso-27001"
+    ],
+    "mcp_candidates": [
+      "MCP-48",
+      "MCP-29"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-09",
+    "name": "Enterprise Architect",
+    "department": "architecture",
+    "skills": [
+      "architecture/togaf",
+      "architecture/archimate",
+      "architecture/c4"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-02"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-10",
+    "name": "Solution Architect",
+    "department": "architecture",
+    "skills": [
+      "architecture/c4",
+      "architecture/adr",
+      "architecture/ddd"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-02",
+      "MCP-03"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-11",
+    "name": "Software Architect",
+    "department": "architecture",
+    "skills": [
+      "architecture/solid",
+      "architecture/clean-architecture",
+      "architecture/hexagonal-architecture"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-12"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-12",
+    "name": "Cloud Architect",
+    "department": "architecture",
+    "skills": [
+      "platform/openshift",
+      "platform/kubernetes",
+      "platform/aws"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-30"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-13",
+    "name": "Data Architect",
+    "department": "architecture",
+    "skills": [
+      "data/data-modeling",
+      "data/postgresql",
+      "data/neo4j"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-13"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-14",
+    "name": "Integration Architect",
+    "department": "architecture",
+    "skills": [
+      "architecture/openapi",
+      "architecture/asyncapi",
+      "data/kafka"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-14"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-15",
+    "name": "AI Architect",
+    "department": "architecture",
+    "skills": [
+      "ai/rag",
+      "ai/mcp",
+      "ai/llm-routing"
+    ],
+    "mcp_candidates": [
+      "MCP-41",
+      "MCP-42",
+      "MCP-43"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-16",
+    "name": "UX Researcher",
+    "department": "architecture",
+    "skills": [
+      "product/user-journeys",
+      "quality/wcag"
+    ],
+    "mcp_candidates": [
+      "MCP-05",
+      "MCP-08"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-17",
+    "name": "UI UX Designer",
+    "department": "architecture",
+    "skills": [
+      "product/design-systems",
+      "product/figma",
+      "quality/wcag"
+    ],
+    "mcp_candidates": [
+      "MCP-05",
+      "MCP-18"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-18",
+    "name": "Frontend Engineer",
+    "department": "engineering",
+    "skills": [
+      "languages/typescript",
+      "frameworks/react",
+      "frameworks/angular"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-10",
+      "MCP-11",
+      "MCP-12",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-19",
+    "name": "Backend Engineer",
+    "department": "engineering",
+    "skills": [
+      "languages/java",
+      "languages/python",
+      "languages/go",
+      "frameworks/quarkus"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-10",
+      "MCP-11",
+      "MCP-12",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-20",
+    "name": "Full Stack Engineer",
+    "department": "engineering",
+    "skills": [
+      "frameworks/react",
+      "frameworks/fastapi",
+      "data/postgresql"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-10",
+      "MCP-11",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-21",
+    "name": "Mobile Engineer",
+    "department": "engineering",
+    "skills": [
+      "frameworks/flutter",
+      "languages/kotlin",
+      "languages/swift"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-10",
+      "MCP-11",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-22",
+    "name": "API Engineer",
+    "department": "engineering",
+    "skills": [
+      "architecture/openapi",
+      "architecture/graphql",
+      "architecture/grpc"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-14",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-23",
+    "name": "Database Engineer",
+    "department": "engineering",
+    "skills": [
+      "data/postgresql",
+      "data/mariadb",
+      "languages/sql"
+    ],
+    "mcp_candidates": [
+      "MCP-13",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-24",
+    "name": "Data Engineer",
+    "department": "engineering",
+    "skills": [
+      "data/etl",
+      "data/kafka",
+      "data/spark"
+    ],
+    "mcp_candidates": [
+      "MCP-13",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-25",
+    "name": "AI ML Engineer",
+    "department": "engineering",
+    "skills": [
+      "ai/pytorch",
+      "ai/transformers",
+      "ai/model-evaluation"
+    ],
+    "mcp_candidates": [
+      "MCP-41",
+      "MCP-42",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-26",
+    "name": "Agent Engineer",
+    "department": "engineering",
+    "skills": [
+      "ai/langgraph",
+      "ai/mcp",
+      "ai/agent-orchestration"
+    ],
+    "mcp_candidates": [
+      "MCP-11",
+      "MCP-46",
+      "MCP-47"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-27",
+    "name": "Legacy Engineer",
+    "department": "engineering",
+    "skills": [
+      "languages/cobol",
+      "frameworks/jakarta-ee",
+      "architecture/soap"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-12",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-28",
+    "name": "Modernization Engineer",
+    "department": "engineering",
+    "skills": [
+      "architecture/strangler-fig",
+      "architecture/clean-architecture"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-12",
+      "MCP-19"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-29",
+    "name": "Code Reviewer",
+    "department": "engineering",
+    "skills": [
+      "architecture/solid",
+      "security/secure-coding",
+      "security/semgrep"
+    ],
+    "mcp_candidates": [
+      "MCP-09",
+      "MCP-12",
+      "MCP-22"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-30",
+    "name": "Documentation Engineer",
+    "department": "engineering",
+    "skills": [
+      "product/markdown",
+      "product/asciidoc",
+      "product/technical-writing"
+    ],
+    "mcp_candidates": [
+      "MCP-02",
+      "MCP-09"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-31",
+    "name": "QA Architect",
+    "department": "quality",
+    "skills": [
+      "quality/atp",
+      "product/requirements-traceability"
+    ],
+    "mcp_candidates": [
+      "MCP-19",
+      "MCP-20",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-32",
+    "name": "Unit Test Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/junit",
+      "quality/pytest",
+      "quality/jest"
+    ],
+    "mcp_candidates": [
+      "MCP-19",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-33",
+    "name": "Integration Test Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/testcontainers",
+      "quality/contract-testing"
+    ],
+    "mcp_candidates": [
+      "MCP-20",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-34",
+    "name": "E2E Test Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/playwright",
+      "quality/cypress",
+      "quality/selenium"
+    ],
+    "mcp_candidates": [
+      "MCP-18",
+      "MCP-20"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-35",
+    "name": "Performance Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/k6",
+      "quality/jmeter",
+      "quality/gatling"
+    ],
+    "mcp_candidates": [
+      "MCP-21",
+      "MCP-35"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-36",
+    "name": "Accessibility Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/wcag",
+      "quality/axe"
+    ],
+    "mcp_candidates": [
+      "MCP-18",
+      "MCP-20"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-37",
+    "name": "Chaos Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/chaos-testing",
+      "operations/slo"
+    ],
+    "mcp_candidates": [
+      "MCP-30",
+      "MCP-35"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-38",
+    "name": "Acceptance Test Engineer",
+    "department": "quality",
+    "skills": [
+      "quality/bdd",
+      "quality/gherkin",
+      "quality/atp",
+      "quality/uat"
+    ],
+    "mcp_candidates": [
+      "MCP-20",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-39",
+    "name": "Security Architect",
+    "department": "security",
+    "skills": [
+      "security/stride",
+      "security/zero-trust",
+      "security/owasp"
+    ],
+    "mcp_candidates": [
+      "MCP-04",
+      "MCP-28"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-40",
+    "name": "Application Security Engineer",
+    "department": "security",
+    "skills": [
+      "security/sast",
+      "security/dast",
+      "security/sca"
+    ],
+    "mcp_candidates": [
+      "MCP-22",
+      "MCP-23",
+      "MCP-24"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-41",
+    "name": "DevSecOps Engineer",
+    "department": "security",
+    "skills": [
+      "security/sbom",
+      "security/cosign",
+      "security/slsa"
+    ],
+    "mcp_candidates": [
+      "MCP-25",
+      "MCP-27",
+      "MCP-33"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-42",
+    "name": "Penetration Testing Agent",
+    "department": "security",
+    "skills": [
+      "security/owasp",
+      "security/dast"
+    ],
+    "mcp_candidates": [
+      "MCP-24",
+      "MCP-11"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-43",
+    "name": "IAM Engineer",
+    "department": "security",
+    "skills": [
+      "security/oauth2",
+      "security/oidc",
+      "security/saml",
+      "security/rbac"
+    ],
+    "mcp_candidates": [
+      "MCP-28",
+      "MCP-30"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-44",
+    "name": "Compliance Engineer",
+    "department": "security",
+    "skills": [
+      "security/iso-27001",
+      "security/iso-42001",
+      "security/nist-ssdf"
+    ],
+    "mcp_candidates": [
+      "MCP-29",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-45",
+    "name": "AI Security Engineer",
+    "department": "security",
+    "skills": [
+      "security/prompt-injection-defense",
+      "ai/model-evaluation"
+    ],
+    "mcp_candidates": [
+      "MCP-42",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-46",
+    "name": "Privacy Engineer",
+    "department": "security",
+    "skills": [
+      "security/privacy",
+      "security/rbac"
+    ],
+    "mcp_candidates": [
+      "MCP-29",
+      "MCP-48"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-47",
+    "name": "Platform Engineer",
+    "department": "operations",
+    "skills": [
+      "platform/openshift",
+      "platform/kubernetes",
+      "platform/helm"
+    ],
+    "mcp_candidates": [
+      "MCP-30",
+      "MCP-33"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-48",
+    "name": "DevOps Engineer",
+    "department": "operations",
+    "skills": [
+      "delivery/tekton",
+      "delivery/jenkins",
+      "delivery/github-actions"
+    ],
+    "mcp_candidates": [
+      "MCP-33",
+      "MCP-17"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-49",
+    "name": "GitOps Engineer",
+    "department": "operations",
+    "skills": [
+      "delivery/argo-cd",
+      "delivery/flux",
+      "platform/kustomize"
+    ],
+    "mcp_candidates": [
+      "MCP-34",
+      "MCP-09"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-50",
+    "name": "Automation Engineer",
+    "department": "operations",
+    "skills": [
+      "platform/ansible",
+      "platform/aap",
+      "platform/terraform"
+    ],
+    "mcp_candidates": [
+      "MCP-31",
+      "MCP-32"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-51",
+    "name": "Network Engineer",
+    "department": "operations",
+    "skills": [
+      "platform/networking",
+      "platform/dns",
+      "platform/tls"
+    ],
+    "mcp_candidates": [
+      "MCP-30",
+      "MCP-35"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-52",
+    "name": "Storage Engineer",
+    "department": "operations",
+    "skills": [
+      "platform/ceph",
+      "platform/odf",
+      "platform/csi"
+    ],
+    "mcp_candidates": [
+      "MCP-30",
+      "MCP-40"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-53",
+    "name": "SRE Engineer",
+    "department": "operations",
+    "skills": [
+      "operations/slo",
+      "operations/sli",
+      "operations/incident-management"
+    ],
+    "mcp_candidates": [
+      "MCP-35",
+      "MCP-39"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-54",
+    "name": "Observability Engineer",
+    "department": "operations",
+    "skills": [
+      "operations/prometheus",
+      "operations/grafana",
+      "operations/opentelemetry"
+    ],
+    "mcp_candidates": [
+      "MCP-35"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-55",
+    "name": "Release Manager",
+    "department": "operations",
+    "skills": [
+      "delivery/semantic-versioning",
+      "security/cosign"
+    ],
+    "mcp_candidates": [
+      "MCP-33",
+      "MCP-34",
+      "MCP-27"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-56",
+    "name": "Support Engineer",
+    "department": "operations",
+    "skills": [
+      "operations/rca",
+      "operations/runbooks"
+    ],
+    "mcp_candidates": [
+      "MCP-35",
+      "MCP-39"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-57",
+    "name": "Knowledge Engineer",
+    "department": "intelligence",
+    "skills": [
+      "ai/rag",
+      "ai/embeddings",
+      "data/pgvector"
+    ],
+    "mcp_candidates": [
+      "MCP-03",
+      "MCP-43",
+      "MCP-44"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-58",
+    "name": "Context Engineer",
+    "department": "intelligence",
+    "skills": [
+      "ai/context-engineering",
+      "ai/token-budgeting"
+    ],
+    "mcp_candidates": [
+      "MCP-45",
+      "MCP-50"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-59",
+    "name": "Model Evaluation Engineer",
+    "department": "intelligence",
+    "skills": [
+      "ai/model-evaluation",
+      "ai/transformers"
+    ],
+    "mcp_candidates": [
+      "MCP-42",
+      "MCP-41"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  },
+  {
+    "id": "AG-60",
+    "name": "Continuous Improvement Agent",
+    "department": "intelligence",
+    "skills": [
+      "product/process-mining",
+      "ai/model-evaluation"
+    ],
+    "mcp_candidates": [
+      "MCP-42",
+      "MCP-48",
+      "MCP-47"
+    ],
+    "permissions": {
+      "production": false,
+      "merge": false,
+      "secrets": false
+    },
+    "status": "design",
+    "budget": {
+      "max_tokens_per_task": 150000,
+      "max_iterations": 20,
+      "timeout_minutes": 60
+    }
+  }
+]

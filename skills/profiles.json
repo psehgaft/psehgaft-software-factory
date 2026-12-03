@@ -1,0 +1,49 @@
+{
+  "java-enterprise": [
+    "languages/java",
+    "frameworks/quarkus",
+    "frameworks/spring-boot",
+    "quality/junit",
+    "delivery/maven",
+    "platform/openshift"
+  ],
+  "python-ai": [
+    "languages/python",
+    "frameworks/fastapi",
+    "ai/langgraph",
+    "ai/mcp",
+    "ai/vllm",
+    "quality/pytest"
+  ],
+  "typescript-web": [
+    "languages/typescript",
+    "frameworks/react",
+    "frameworks/next-js",
+    "quality/playwright"
+  ],
+  "go-cloud-native": [
+    "languages/go",
+    "frameworks/gin",
+    "platform/kubernetes",
+    "platform/openshift"
+  ],
+  "openshift-platform": [
+    "platform/openshift",
+    "platform/kubernetes",
+    "platform/ansible",
+    "platform/aap",
+    "delivery/argo-cd",
+    "delivery/tekton"
+  ],
+  "dotnet": [
+    "languages/csharp",
+    "frameworks/asp-net-core"
+  ],
+  "mobile": [
+    "languages/dart",
+    "frameworks/flutter",
+    "languages/kotlin",
+    "languages/swift",
+    "frameworks/react-native"
+  ]
+}

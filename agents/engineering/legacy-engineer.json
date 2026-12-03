@@ -1,0 +1,26 @@
+{
+  "id": "AG-27",
+  "name": "Legacy Engineer",
+  "department": "engineering",
+  "skills": [
+    "languages/cobol",
+    "frameworks/jakarta-ee",
+    "architecture/soap"
+  ],
+  "mcp_candidates": [
+    "MCP-09",
+    "MCP-12",
+    "MCP-11"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

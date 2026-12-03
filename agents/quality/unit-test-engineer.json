@@ -1,0 +1,25 @@
+{
+  "id": "AG-32",
+  "name": "Unit Test Engineer",
+  "department": "quality",
+  "skills": [
+    "quality/junit",
+    "quality/pytest",
+    "quality/jest"
+  ],
+  "mcp_candidates": [
+    "MCP-19",
+    "MCP-11"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

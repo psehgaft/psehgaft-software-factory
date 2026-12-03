@@ -1,0 +1,25 @@
+{
+  "id": "AG-51",
+  "name": "Network Engineer",
+  "department": "operations",
+  "skills": [
+    "platform/networking",
+    "platform/dns",
+    "platform/tls"
+  ],
+  "mcp_candidates": [
+    "MCP-30",
+    "MCP-35"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

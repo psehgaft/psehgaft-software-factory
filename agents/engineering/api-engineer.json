@@ -1,0 +1,26 @@
+{
+  "id": "AG-22",
+  "name": "API Engineer",
+  "department": "engineering",
+  "skills": [
+    "architecture/openapi",
+    "architecture/graphql",
+    "architecture/grpc"
+  ],
+  "mcp_candidates": [
+    "MCP-09",
+    "MCP-14",
+    "MCP-19"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

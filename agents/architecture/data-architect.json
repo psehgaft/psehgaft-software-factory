@@ -1,0 +1,25 @@
+{
+  "id": "AG-13",
+  "name": "Data Architect",
+  "department": "architecture",
+  "skills": [
+    "data/data-modeling",
+    "data/postgresql",
+    "data/neo4j"
+  ],
+  "mcp_candidates": [
+    "MCP-04",
+    "MCP-13"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

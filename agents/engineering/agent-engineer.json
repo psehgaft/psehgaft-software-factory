@@ -1,0 +1,26 @@
+{
+  "id": "AG-26",
+  "name": "Agent Engineer",
+  "department": "engineering",
+  "skills": [
+    "ai/langgraph",
+    "ai/mcp",
+    "ai/agent-orchestration"
+  ],
+  "mcp_candidates": [
+    "MCP-11",
+    "MCP-46",
+    "MCP-47"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

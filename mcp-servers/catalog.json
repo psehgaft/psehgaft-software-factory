@@ -1,0 +1,352 @@
+[
+  {
+    "id": "MCP-01",
+    "name": "Project Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-02",
+    "name": "Documentation",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-03",
+    "name": "Knowledge Base",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-04",
+    "name": "Architecture",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-05",
+    "name": "UI Design",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-06",
+    "name": "Research",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-07",
+    "name": "Communication",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-08",
+    "name": "Requirements",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-09",
+    "name": "Git",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-10",
+    "name": "Filesystem",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-11",
+    "name": "Sandbox",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-12",
+    "name": "Code Intelligence",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-13",
+    "name": "Database",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-14",
+    "name": "API Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-15",
+    "name": "Dependency Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-16",
+    "name": "Artifact Repository",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-17",
+    "name": "Container Registry",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-18",
+    "name": "Browser Automation",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-19",
+    "name": "Unit Testing",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-20",
+    "name": "Integration Testing",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-21",
+    "name": "Performance Testing",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-22",
+    "name": "Static Analysis",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-23",
+    "name": "Vulnerability Scanner",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-24",
+    "name": "Dynamic Analysis",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-25",
+    "name": "SBOM",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-26",
+    "name": "Secret Detection",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-27",
+    "name": "Supply Chain Security",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-28",
+    "name": "Policy Engine",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-29",
+    "name": "Compliance",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-30",
+    "name": "Kubernetes",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-31",
+    "name": "Ansible",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-32",
+    "name": "Infrastructure as Code",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-33",
+    "name": "CI CD",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-34",
+    "name": "GitOps",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-35",
+    "name": "Observability",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-36",
+    "name": "Secrets Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-37",
+    "name": "Cloud Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-38",
+    "name": "Virtualization",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-39",
+    "name": "ITSM",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-40",
+    "name": "Backup",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-41",
+    "name": "Model Registry",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-42",
+    "name": "Model Evaluation",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-43",
+    "name": "Vector Search",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-44",
+    "name": "Knowledge Graph",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-45",
+    "name": "Token Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-46",
+    "name": "Agent Registry",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-47",
+    "name": "Workflow Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-48",
+    "name": "Audit Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-49",
+    "name": "FinOps",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  },
+  {
+    "id": "MCP-50",
+    "name": "Memory Management",
+    "status": "planned",
+    "transport": "to-be-selected",
+    "authorization": "deny-by-default"
+  }
+]

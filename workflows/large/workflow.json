@@ -1,0 +1,18 @@
+{
+  "size": "large",
+  "profile_target": 40,
+  "token_budget": 250000000,
+  "stages": [
+    "discovery",
+    "classification",
+    "architecture",
+    "planning",
+    "implementation",
+    "independent-review",
+    "acceptance",
+    "release-approval",
+    "operations",
+    "improvement"
+  ],
+  "status": "design"
+}

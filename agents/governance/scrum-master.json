@@ -1,0 +1,24 @@
+{
+  "id": "AG-05",
+  "name": "Scrum Master",
+  "department": "governance",
+  "skills": [
+    "product/scrum",
+    "product/kanban"
+  ],
+  "mcp_candidates": [
+    "MCP-01",
+    "MCP-07"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

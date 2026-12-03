@@ -1,0 +1,25 @@
+{
+  "id": "AG-31",
+  "name": "QA Architect",
+  "department": "quality",
+  "skills": [
+    "quality/atp",
+    "product/requirements-traceability"
+  ],
+  "mcp_candidates": [
+    "MCP-19",
+    "MCP-20",
+    "MCP-48"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

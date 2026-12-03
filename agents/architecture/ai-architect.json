@@ -1,0 +1,26 @@
+{
+  "id": "AG-15",
+  "name": "AI Architect",
+  "department": "architecture",
+  "skills": [
+    "ai/rag",
+    "ai/mcp",
+    "ai/llm-routing"
+  ],
+  "mcp_candidates": [
+    "MCP-41",
+    "MCP-42",
+    "MCP-43"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

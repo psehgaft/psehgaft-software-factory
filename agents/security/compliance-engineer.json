@@ -1,0 +1,25 @@
+{
+  "id": "AG-44",
+  "name": "Compliance Engineer",
+  "department": "security",
+  "skills": [
+    "security/iso-27001",
+    "security/iso-42001",
+    "security/nist-ssdf"
+  ],
+  "mcp_candidates": [
+    "MCP-29",
+    "MCP-48"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

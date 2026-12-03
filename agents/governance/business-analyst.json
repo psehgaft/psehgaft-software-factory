@@ -1,0 +1,26 @@
+{
+  "id": "AG-04",
+  "name": "Business Analyst",
+  "department": "governance",
+  "skills": [
+    "architecture/bpmn",
+    "architecture/uml",
+    "product/requirements-traceability"
+  ],
+  "mcp_candidates": [
+    "MCP-08",
+    "MCP-02",
+    "MCP-04"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

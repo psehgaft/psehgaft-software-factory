@@ -1,0 +1,24 @@
+{
+  "id": "AG-59",
+  "name": "Model Evaluation Engineer",
+  "department": "intelligence",
+  "skills": [
+    "ai/model-evaluation",
+    "ai/transformers"
+  ],
+  "mcp_candidates": [
+    "MCP-42",
+    "MCP-41"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

@@ -1,0 +1,54 @@
+# MCP registry
+
+Planned capabilities, not implemented servers. Deny by default; group by trust boundary.
+
+- MCP-01: Project Management
+- MCP-02: Documentation
+- MCP-03: Knowledge Base
+- MCP-04: Architecture
+- MCP-05: UI Design
+- MCP-06: Research
+- MCP-07: Communication
+- MCP-08: Requirements
+- MCP-09: Git
+- MCP-10: Filesystem
+- MCP-11: Sandbox
+- MCP-12: Code Intelligence
+- MCP-13: Database
+- MCP-14: API Management
+- MCP-15: Dependency Management
+- MCP-16: Artifact Repository
+- MCP-17: Container Registry
+- MCP-18: Browser Automation
+- MCP-19: Unit Testing
+- MCP-20: Integration Testing
+- MCP-21: Performance Testing
+- MCP-22: Static Analysis
+- MCP-23: Vulnerability Scanner
+- MCP-24: Dynamic Analysis
+- MCP-25: SBOM
+- MCP-26: Secret Detection
+- MCP-27: Supply Chain Security
+- MCP-28: Policy Engine
+- MCP-29: Compliance
+- MCP-30: Kubernetes
+- MCP-31: Ansible
+- MCP-32: Infrastructure as Code
+- MCP-33: CI CD
+- MCP-34: GitOps
+- MCP-35: Observability
+- MCP-36: Secrets Management
+- MCP-37: Cloud Management
+- MCP-38: Virtualization
+- MCP-39: ITSM
+- MCP-40: Backup
+- MCP-41: Model Registry
+- MCP-42: Model Evaluation
+- MCP-43: Vector Search
+- MCP-44: Knowledge Graph
+- MCP-45: Token Management
+- MCP-46: Agent Registry
+- MCP-47: Workflow Management
+- MCP-48: Audit Management
+- MCP-49: FinOps
+- MCP-50: Memory Management

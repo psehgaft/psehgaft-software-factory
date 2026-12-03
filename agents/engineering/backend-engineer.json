@@ -1,0 +1,29 @@
+{
+  "id": "AG-19",
+  "name": "Backend Engineer",
+  "department": "engineering",
+  "skills": [
+    "languages/java",
+    "languages/python",
+    "languages/go",
+    "frameworks/quarkus"
+  ],
+  "mcp_candidates": [
+    "MCP-09",
+    "MCP-10",
+    "MCP-11",
+    "MCP-12",
+    "MCP-19"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

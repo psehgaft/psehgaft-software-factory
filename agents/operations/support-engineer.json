@@ -1,0 +1,24 @@
+{
+  "id": "AG-56",
+  "name": "Support Engineer",
+  "department": "operations",
+  "skills": [
+    "operations/rca",
+    "operations/runbooks"
+  ],
+  "mcp_candidates": [
+    "MCP-35",
+    "MCP-39"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

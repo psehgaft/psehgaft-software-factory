@@ -1,0 +1,26 @@
+{
+  "id": "AG-38",
+  "name": "Acceptance Test Engineer",
+  "department": "quality",
+  "skills": [
+    "quality/bdd",
+    "quality/gherkin",
+    "quality/atp",
+    "quality/uat"
+  ],
+  "mcp_candidates": [
+    "MCP-20",
+    "MCP-48"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "AG-45",
+  "name": "AI Security Engineer",
+  "department": "security",
+  "skills": [
+    "security/prompt-injection-defense",
+    "ai/model-evaluation"
+  ],
+  "mcp_candidates": [
+    "MCP-42",
+    "MCP-48"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

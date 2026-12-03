@@ -1,0 +1,25 @@
+{
+  "id": "AG-34",
+  "name": "E2E Test Engineer",
+  "department": "quality",
+  "skills": [
+    "quality/playwright",
+    "quality/cypress",
+    "quality/selenium"
+  ],
+  "mcp_candidates": [
+    "MCP-18",
+    "MCP-20"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

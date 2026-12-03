@@ -1,0 +1,26 @@
+{
+  "id": "AG-40",
+  "name": "Application Security Engineer",
+  "department": "security",
+  "skills": [
+    "security/sast",
+    "security/dast",
+    "security/sca"
+  ],
+  "mcp_candidates": [
+    "MCP-22",
+    "MCP-23",
+    "MCP-24"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

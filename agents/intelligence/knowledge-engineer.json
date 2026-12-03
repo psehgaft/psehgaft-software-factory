@@ -1,0 +1,26 @@
+{
+  "id": "AG-57",
+  "name": "Knowledge Engineer",
+  "department": "intelligence",
+  "skills": [
+    "ai/rag",
+    "ai/embeddings",
+    "data/pgvector"
+  ],
+  "mcp_candidates": [
+    "MCP-03",
+    "MCP-43",
+    "MCP-44"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

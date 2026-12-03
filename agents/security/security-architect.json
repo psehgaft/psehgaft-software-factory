@@ -1,0 +1,25 @@
+{
+  "id": "AG-39",
+  "name": "Security Architect",
+  "department": "security",
+  "skills": [
+    "security/stride",
+    "security/zero-trust",
+    "security/owasp"
+  ],
+  "mcp_candidates": [
+    "MCP-04",
+    "MCP-28"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

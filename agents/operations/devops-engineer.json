@@ -1,0 +1,25 @@
+{
+  "id": "AG-48",
+  "name": "DevOps Engineer",
+  "department": "operations",
+  "skills": [
+    "delivery/tekton",
+    "delivery/jenkins",
+    "delivery/github-actions"
+  ],
+  "mcp_candidates": [
+    "MCP-33",
+    "MCP-17"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

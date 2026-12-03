@@ -1,0 +1,26 @@
+{
+  "id": "AG-41",
+  "name": "DevSecOps Engineer",
+  "department": "security",
+  "skills": [
+    "security/sbom",
+    "security/cosign",
+    "security/slsa"
+  ],
+  "mcp_candidates": [
+    "MCP-25",
+    "MCP-27",
+    "MCP-33"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

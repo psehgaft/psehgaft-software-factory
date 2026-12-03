@@ -1,0 +1,25 @@
+{
+  "id": "AG-49",
+  "name": "GitOps Engineer",
+  "department": "operations",
+  "skills": [
+    "delivery/argo-cd",
+    "delivery/flux",
+    "platform/kustomize"
+  ],
+  "mcp_candidates": [
+    "MCP-34",
+    "MCP-09"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

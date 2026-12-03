@@ -1,0 +1,27 @@
+{
+  "id": "AG-20",
+  "name": "Full Stack Engineer",
+  "department": "engineering",
+  "skills": [
+    "frameworks/react",
+    "frameworks/fastapi",
+    "data/postgresql"
+  ],
+  "mcp_candidates": [
+    "MCP-09",
+    "MCP-10",
+    "MCP-11",
+    "MCP-19"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

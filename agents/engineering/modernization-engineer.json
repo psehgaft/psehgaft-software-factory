@@ -1,0 +1,25 @@
+{
+  "id": "AG-28",
+  "name": "Modernization Engineer",
+  "department": "engineering",
+  "skills": [
+    "architecture/strangler-fig",
+    "architecture/clean-architecture"
+  ],
+  "mcp_candidates": [
+    "MCP-09",
+    "MCP-12",
+    "MCP-19"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

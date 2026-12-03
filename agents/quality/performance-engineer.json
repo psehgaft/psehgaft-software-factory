@@ -1,0 +1,25 @@
+{
+  "id": "AG-35",
+  "name": "Performance Engineer",
+  "department": "quality",
+  "skills": [
+    "quality/k6",
+    "quality/jmeter",
+    "quality/gatling"
+  ],
+  "mcp_candidates": [
+    "MCP-21",
+    "MCP-35"
+  ],
+  "permissions": {
+    "production": false,
+    "merge": false,
+    "secrets": false
+  },
+  "status": "design",
+  "budget": {
+    "max_tokens_per_task": 150000,
+    "max_iterations": 20,
+    "timeout_minutes": 60
+  }
+}

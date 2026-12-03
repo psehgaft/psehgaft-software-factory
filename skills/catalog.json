@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "languages/python",
+    "name": "Python",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/python/SKILL.md"
+  },
+  {
+    "id": "languages/java",
+    "name": "Java",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/java/SKILL.md"
+  },
+  {
+    "id": "languages/javascript",
+    "name": "JavaScript",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/javascript/SKILL.md"
+  },
+  {
+    "id": "languages/typescript",
+    "name": "TypeScript",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/typescript/SKILL.md"
+  },
+  {
+    "id": "languages/go",
+    "name": "Go",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/go/SKILL.md"
+  },
+  {
+    "id": "languages/rust",
+    "name": "Rust",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/rust/SKILL.md"
+  },
+  {
+    "id": "languages/c",
+    "name": "C",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/c/SKILL.md"
+  },
+  {
+    "id": "languages/cpp",
+    "name": "C++",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/cpp/SKILL.md"
+  },
+  {
+    "id": "languages/csharp",
+    "name": "C#",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/csharp/SKILL.md"
+  },
+  {
+    "id": "languages/kotlin",
+    "name": "Kotlin",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/kotlin/SKILL.md"
+  },
+  {
+    "id": "languages/swift",
+    "name": "Swift",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/swift/SKILL.md"
+  },
+  {
+    "id": "languages/ruby",
+    "name": "Ruby",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/ruby/SKILL.md"
+  },
+  {
+    "id": "languages/php",
+    "name": "PHP",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/php/SKILL.md"
+  },
+  {
+    "id": "languages/sql",
+    "name": "SQL",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/sql/SKILL.md"
+  },
+  {
+    "id": "languages/bash",
+    "name": "Bash",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/bash/SKILL.md"
+  },
+  {
+    "id": "languages/powershell",
+    "name": "PowerShell",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/powershell/SKILL.md"
+  },
+  {
+    "id": "languages/cobol",
+    "name": "COBOL",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/cobol/SKILL.md"
+  },
+  {
+    "id": "languages/scala",
+    "name": "Scala",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/scala/SKILL.md"
+  },
+  {
+    "id": "languages/dart",
+    "name": "Dart",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/dart/SKILL.md"
+  },
+  {
+    "id": "languages/r",
+    "name": "R",
+    "category": "languages",
+    "status": "starter",
+    "path": "skills/languages/r/SKILL.md"
+  },
+  {
+    "id": "frameworks/react",
+    "name": "React",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/react/SKILL.md"
+  },
+  {
+    "id": "frameworks/angular",
+    "name": "Angular",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/angular/SKILL.md"
+  },
+  {
+    "id": "frameworks/vue",
+    "name": "Vue",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/vue/SKILL.md"
+  },
+  {
+    "id": "frameworks/next-js",
+    "name": "Next.js",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/next-js/SKILL.md"
+  },
+  {
+    "id": "frameworks/spring-boot",
+    "name": "Spring Boot",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/spring-boot/SKILL.md"
+  },
+  {
+    "id": "frameworks/quarkus",
+    "name": "Quarkus",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/quarkus/SKILL.md"
+  },
+  {
+    "id": "frameworks/jakarta-ee",
+    "name": "Jakarta EE",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/jakarta-ee/SKILL.md"
+  },
+  {
+    "id": "frameworks/fastapi",
+    "name": "FastAPI",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/fastapi/SKILL.md"
+  },
+  {
+    "id": "frameworks/django",
+    "name": "Django",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/django/SKILL.md"
+  },
+  {
+    "id": "frameworks/flask",
+    "name": "Flask",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/flask/SKILL.md"
+  },
+  {
+    "id": "frameworks/express",
+    "name": "Express",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/express/SKILL.md"
+  },
+  {
+    "id": "frameworks/nestjs",
+    "name": "NestJS",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/nestjs/SKILL.md"
+  },
+  {
+    "id": "frameworks/asp-net-core",
+    "name": "ASP.NET Core",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/asp-net-core/SKILL.md"
+  },
+  {
+    "id": "frameworks/flutter",
+    "name": "Flutter",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/flutter/SKILL.md"
+  },
+  {
+    "id": "frameworks/react-native",
+    "name": "React Native",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/react-native/SKILL.md"
+  },
+  {
+    "id": "frameworks/gin",
+    "name": "Gin",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/gin/SKILL.md"
+  },
+  {
+    "id": "frameworks/rails",
+    "name": "Rails",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/rails/SKILL.md"
+  },
+  {
+    "id": "frameworks/laravel",
+    "name": "Laravel",
+    "category": "frameworks",
+    "status": "starter",
+    "path": "skills/frameworks/laravel/SKILL.md"
+  },
+  {
+    "id": "platform/openshift",
+    "name": "OpenShift",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/openshift/SKILL.md"
+  },
+  {
+    "id": "platform/kubernetes",
+    "name": "Kubernetes",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/kubernetes/SKILL.md"
+  },
+  {
+    "id": "platform/rhel",
+    "name": "RHEL",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/rhel/SKILL.md"
+  },
+  {
+    "id": "platform/fedora",
+    "name": "Fedora",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/fedora/SKILL.md"
+  },
+  {
+    "id": "platform/podman",
+    "name": "Podman",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/podman/SKILL.md"
+  },
+  {
+    "id": "platform/docker",
+    "name": "Docker",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/docker/SKILL.md"
+  },
+  {
+    "id": "platform/helm",
+    "name": "Helm",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/helm/SKILL.md"
+  },
+  {
+    "id": "platform/kustomize",
+    "name": "Kustomize",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/kustomize/SKILL.md"
+  },
+  {
+    "id": "platform/kubevirt",
+    "name": "KubeVirt",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/kubevirt/SKILL.md"
+  },
+  {
+    "id": "platform/odf",
+    "name": "ODF",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/odf/SKILL.md"
+  },
+  {
+    "id": "platform/ceph",
+    "name": "Ceph",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/ceph/SKILL.md"
+  },
+  {
+    "id": "platform/aws",
+    "name": "AWS",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/aws/SKILL.md"
+  },
+  {
+    "id": "platform/azure",
+    "name": "Azure",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/azure/SKILL.md"
+  },
+  {
+    "id": "platform/gcp",
+    "name": "GCP",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/gcp/SKILL.md"
+  },
+  {
+    "id": "platform/terraform",
+    "name": "Terraform",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/terraform/SKILL.md"
+  },
+  {
+    "id": "platform/opentofu",
+    "name": "OpenTofu",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/opentofu/SKILL.md"
+  },
+  {
+    "id": "platform/ansible",
+    "name": "Ansible",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/ansible/SKILL.md"
+  },
+  {
+    "id": "platform/aap",
+    "name": "AAP",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/aap/SKILL.md"
+  },
+  {
+    "id": "platform/linux",
+    "name": "Linux",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/linux/SKILL.md"
+  },
+  {
+    "id": "platform/service-mesh",
+    "name": "Service Mesh",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/service-mesh/SKILL.md"
+  },
+  {
+    "id": "platform/dns",
+    "name": "DNS",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/dns/SKILL.md"
+  },
+  {
+    "id": "platform/tls",
+    "name": "TLS",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/tls/SKILL.md"
+  },
+  {
+    "id": "platform/networking",
+    "name": "Networking",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/networking/SKILL.md"
+  },
+  {
+    "id": "platform/csi",
+    "name": "CSI",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/csi/SKILL.md"
+  },
+  {
+    "id": "platform/velero",
+    "name": "Velero",
+    "category": "platform",
+    "status": "starter",
+    "path": "skills/platform/velero/SKILL.md"
+  },
+  {
+    "id": "data/postgresql",
+    "name": "PostgreSQL",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/postgresql/SKILL.md"
+  },
+  {
+    "id": "data/mariadb",
+    "name": "MariaDB",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/mariadb/SKILL.md"
+  },
+  {
+    "id": "data/mongodb",
+    "name": "MongoDB",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/mongodb/SKILL.md"
+  },
+  {
+    "id": "data/sql-server",
+    "name": "SQL Server",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/sql-server/SKILL.md"
+  },
+  {
+    "id": "data/redis",
+    "name": "Redis",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/redis/SKILL.md"
+  },
+  {
+    "id": "data/valkey",
+    "name": "Valkey",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/valkey/SKILL.md"
+  },
+  {
+    "id": "data/kafka",
+    "name": "Kafka",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/kafka/SKILL.md"
+  },
+  {
+    "id": "data/nats",
+    "name": "NATS",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/nats/SKILL.md"
+  },
+  {
+    "id": "data/spark",
+    "name": "Spark",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/spark/SKILL.md"
+  },
+  {
+    "id": "data/etl",
+    "name": "ETL",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/etl/SKILL.md"
+  },
+  {
+    "id": "data/data-modeling",
+    "name": "Data Modeling",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/data-modeling/SKILL.md"
+  },
+  {
+    "id": "data/pgvector",
+    "name": "pgvector",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/pgvector/SKILL.md"
+  },
+  {
+    "id": "data/qdrant",
+    "name": "Qdrant",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/qdrant/SKILL.md"
+  },
+  {
+    "id": "data/milvus",
+    "name": "Milvus",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/milvus/SKILL.md"
+  },
+  {
+    "id": "data/neo4j",
+    "name": "Neo4j",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/neo4j/SKILL.md"
+  },
+  {
+    "id": "data/s3",
+    "name": "S3",
+    "category": "data",
+    "status": "starter",
+    "path": "skills/data/s3/SKILL.md"
+  },
+  {
+    "id": "ai/llm-routing",
+    "name": "LLM Routing",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/llm-routing/SKILL.md"
+  },
+  {
+    "id": "ai/rag",
+    "name": "RAG",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/rag/SKILL.md"
+  },
+  {
+    "id": "ai/embeddings",
+    "name": "Embeddings",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/embeddings/SKILL.md"
+  },
+  {
+    "id": "ai/reranking",
+    "name": "Reranking",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/reranking/SKILL.md"
+  },
+  {
+    "id": "ai/vllm",
+    "name": "vLLM",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/vllm/SKILL.md"
+  },
+  {
+    "id": "ai/sglang",
+    "name": "SGLang",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/sglang/SKILL.md"
+  },
+  {
+    "id": "ai/kserve",
+    "name": "KServe",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/kserve/SKILL.md"
+  },
+  {
+    "id": "ai/openshift-ai",
+    "name": "OpenShift AI",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/openshift-ai/SKILL.md"
+  },
+  {
+    "id": "ai/langgraph",
+    "name": "LangGraph",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/langgraph/SKILL.md"
+  },
+  {
+    "id": "ai/temporal",
+    "name": "Temporal",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/temporal/SKILL.md"
+  },
+  {
+    "id": "ai/mcp",
+    "name": "MCP",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/mcp/SKILL.md"
+  },
+  {
+    "id": "ai/a2a",
+    "name": "A2A",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/a2a/SKILL.md"
+  },
+  {
+    "id": "ai/prompt-engineering",
+    "name": "Prompt Engineering",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/prompt-engineering/SKILL.md"
+  },
+  {
+    "id": "ai/context-engineering",
+    "name": "Context Engineering",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/context-engineering/SKILL.md"
+  },
+  {
+    "id": "ai/model-evaluation",
+    "name": "Model Evaluation",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/model-evaluation/SKILL.md"
+  },
+  {
+    "id": "ai/fine-tuning",
+    "name": "Fine Tuning",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/fine-tuning/SKILL.md"
+  },
+  {
+    "id": "ai/pytorch",
+    "name": "PyTorch",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/pytorch/SKILL.md"
+  },
+  {
+    "id": "ai/transformers",
+    "name": "Transformers",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/transformers/SKILL.md"
+  },
+  {
+    "id": "ai/agent-orchestration",
+    "name": "Agent Orchestration",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/agent-orchestration/SKILL.md"
+  },
+  {
+    "id": "ai/token-budgeting",
+    "name": "Token Budgeting",
+    "category": "ai",
+    "status": "starter",
+    "path": "skills/ai/token-budgeting/SKILL.md"
+  },
+  {
+    "id": "architecture/c4",
+    "name": "C4",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/c4/SKILL.md"
+  },
+  {
+    "id": "architecture/adr",
+    "name": "ADR",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/adr/SKILL.md"
+  },
+  {
+    "id": "architecture/ddd",
+    "name": "DDD",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/ddd/SKILL.md"
+  },
+  {
+    "id": "architecture/solid",
+    "name": "SOLID",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/solid/SKILL.md"
+  },
+  {
+    "id": "architecture/clean-architecture",
+    "name": "Clean Architecture",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/clean-architecture/SKILL.md"
+  },
+  {
+    "id": "architecture/hexagonal-architecture",
+    "name": "Hexagonal Architecture",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/hexagonal-architecture/SKILL.md"
+  },
+  {
+    "id": "architecture/microservices",
+    "name": "Microservices",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/microservices/SKILL.md"
+  },
+  {
+    "id": "architecture/modular-monolith",
+    "name": "Modular Monolith",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/modular-monolith/SKILL.md"
+  },
+  {
+    "id": "architecture/event-driven-architecture",
+    "name": "Event Driven Architecture",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/event-driven-architecture/SKILL.md"
+  },
+  {
+    "id": "architecture/togaf",
+    "name": "TOGAF",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/togaf/SKILL.md"
+  },
+  {
+    "id": "architecture/archimate",
+    "name": "ArchiMate",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/archimate/SKILL.md"
+  },
+  {
+    "id": "architecture/openapi",
+    "name": "OpenAPI",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/openapi/SKILL.md"
+  },
+  {
+    "id": "architecture/asyncapi",
+    "name": "AsyncAPI",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/asyncapi/SKILL.md"
+  },
+  {
+    "id": "architecture/graphql",
+    "name": "GraphQL",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/graphql/SKILL.md"
+  },
+  {
+    "id": "architecture/grpc",
+    "name": "gRPC",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/grpc/SKILL.md"
+  },
+  {
+    "id": "architecture/rest",
+    "name": "REST",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/rest/SKILL.md"
+  },
+  {
+    "id": "architecture/soap",
+    "name": "SOAP",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/soap/SKILL.md"
+  },
+  {
+    "id": "architecture/strangler-fig",
+    "name": "Strangler Fig",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/strangler-fig/SKILL.md"
+  },
+  {
+    "id": "architecture/bpmn",
+    "name": "BPMN",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/bpmn/SKILL.md"
+  },
+  {
+    "id": "architecture/uml",
+    "name": "UML",
+    "category": "architecture",
+    "status": "starter",
+    "path": "skills/architecture/uml/SKILL.md"
+  },
+  {
+    "id": "quality/junit",
+    "name": "JUnit",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/junit/SKILL.md"
+  },
+  {
+    "id": "quality/pytest",
+    "name": "Pytest",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/pytest/SKILL.md"
+  },
+  {
+    "id": "quality/jest",
+    "name": "Jest",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/jest/SKILL.md"
+  },
+  {
+    "id": "quality/playwright",
+    "name": "Playwright",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/playwright/SKILL.md"
+  },
+  {
+    "id": "quality/cypress",
+    "name": "Cypress",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/cypress/SKILL.md"
+  },
+  {
+    "id": "quality/selenium",
+    "name": "Selenium",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/selenium/SKILL.md"
+  },
+  {
+    "id": "quality/testcontainers",
+    "name": "Testcontainers",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/testcontainers/SKILL.md"
+  },
+  {
+    "id": "quality/contract-testing",
+    "name": "Contract Testing",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/contract-testing/SKILL.md"
+  },
+  {
+    "id": "quality/k6",
+    "name": "k6",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/k6/SKILL.md"
+  },
+  {
+    "id": "quality/jmeter",
+    "name": "JMeter",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/jmeter/SKILL.md"
+  },
+  {
+    "id": "quality/gatling",
+    "name": "Gatling",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/gatling/SKILL.md"
+  },
+  {
+    "id": "quality/bdd",
+    "name": "BDD",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/bdd/SKILL.md"
+  },
+  {
+    "id": "quality/gherkin",
+    "name": "Gherkin",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/gherkin/SKILL.md"
+  },
+  {
+    "id": "quality/cucumber",
+    "name": "Cucumber",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/cucumber/SKILL.md"
+  },
+  {
+    "id": "quality/atp",
+    "name": "ATP",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/atp/SKILL.md"
+  },
+  {
+    "id": "quality/uat",
+    "name": "UAT",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/uat/SKILL.md"
+  },
+  {
+    "id": "quality/wcag",
+    "name": "WCAG",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/wcag/SKILL.md"
+  },
+  {
+    "id": "quality/axe",
+    "name": "Axe",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/axe/SKILL.md"
+  },
+  {
+    "id": "quality/chaos-testing",
+    "name": "Chaos Testing",
+    "category": "quality",
+    "status": "starter",
+    "path": "skills/quality/chaos-testing/SKILL.md"
+  },
+  {
+    "id": "security/owasp",
+    "name": "OWASP",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/owasp/SKILL.md"
+  },
+  {
+    "id": "security/stride",
+    "name": "STRIDE",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/stride/SKILL.md"
+  },
+  {
+    "id": "security/sast",
+    "name": "SAST",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/sast/SKILL.md"
+  },
+  {
+    "id": "security/dast",
+    "name": "DAST",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/dast/SKILL.md"
+  },
+  {
+    "id": "security/sca",
+    "name": "SCA",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/sca/SKILL.md"
+  },
+  {
+    "id": "security/semgrep",
+    "name": "Semgrep",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/semgrep/SKILL.md"
+  },
+  {
+    "id": "security/sonarqube",
+    "name": "SonarQube",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/sonarqube/SKILL.md"
+  },
+  {
+    "id": "security/trivy",
+    "name": "Trivy",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/trivy/SKILL.md"
+  },
+  {
+    "id": "security/grype",
+    "name": "Grype",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/grype/SKILL.md"
+  },
+  {
+    "id": "security/syft",
+    "name": "Syft",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/syft/SKILL.md"
+  },
+  {
+    "id": "security/cyclonedx",
+    "name": "CycloneDX",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/cyclonedx/SKILL.md"
+  },
+  {
+    "id": "security/spdx",
+    "name": "SPDX",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/spdx/SKILL.md"
+  },
+  {
+    "id": "security/cosign",
+    "name": "Cosign",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/cosign/SKILL.md"
+  },
+  {
+    "id": "security/sigstore",
+    "name": "Sigstore",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/sigstore/SKILL.md"
+  },
+  {
+    "id": "security/gitleaks",
+    "name": "Gitleaks",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/gitleaks/SKILL.md"
+  },
+  {
+    "id": "security/opa",
+    "name": "OPA",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/opa/SKILL.md"
+  },
+  {
+    "id": "security/kyverno",
+    "name": "Kyverno",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/kyverno/SKILL.md"
+  },
+  {
+    "id": "security/oauth2",
+    "name": "OAuth2",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/oauth2/SKILL.md"
+  },
+  {
+    "id": "security/oidc",
+    "name": "OIDC",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/oidc/SKILL.md"
+  },
+  {
+    "id": "security/saml",
+    "name": "SAML",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/saml/SKILL.md"
+  },
+  {
+    "id": "security/rbac",
+    "name": "RBAC",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/rbac/SKILL.md"
+  },
+  {
+    "id": "security/abac",
+    "name": "ABAC",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/abac/SKILL.md"
+  },
+  {
+    "id": "security/ldap",
+    "name": "LDAP",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/ldap/SKILL.md"
+  },
+  {
+    "id": "security/vault",
+    "name": "Vault",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/vault/SKILL.md"
+  },
+  {
+    "id": "security/keycloak",
+    "name": "Keycloak",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/keycloak/SKILL.md"
+  },
+  {
+    "id": "security/zero-trust",
+    "name": "Zero Trust",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/zero-trust/SKILL.md"
+  },
+  {
+    "id": "security/prompt-injection-defense",
+    "name": "Prompt Injection Defense",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/prompt-injection-defense/SKILL.md"
+  },
+  {
+    "id": "security/privacy",
+    "name": "Privacy",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/privacy/SKILL.md"
+  },
+  {
+    "id": "security/iso-27001",
+    "name": "ISO 27001",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/iso-27001/SKILL.md"
+  },
+  {
+    "id": "security/iso-42001",
+    "name": "ISO 42001",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/iso-42001/SKILL.md"
+  },
+  {
+    "id": "security/nist-ssdf",
+    "name": "NIST SSDF",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/nist-ssdf/SKILL.md"
+  },
+  {
+    "id": "security/nist-ai-rmf",
+    "name": "NIST AI RMF",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/nist-ai-rmf/SKILL.md"
+  },
+  {
+    "id": "security/slsa",
+    "name": "SLSA",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/slsa/SKILL.md"
+  },
+  {
+    "id": "security/secure-coding",
+    "name": "Secure Coding",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/secure-coding/SKILL.md"
+  },
+  {
+    "id": "security/sbom",
+    "name": "SBOM",
+    "category": "security",
+    "status": "starter",
+    "path": "skills/security/sbom/SKILL.md"
+  },
+  {
+    "id": "delivery/git",
+    "name": "Git",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/git/SKILL.md"
+  },
+  {
+    "id": "delivery/github",
+    "name": "GitHub",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/github/SKILL.md"
+  },
+  {
+    "id": "delivery/gitlab",
+    "name": "GitLab",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/gitlab/SKILL.md"
+  },
+  {
+    "id": "delivery/tekton",
+    "name": "Tekton",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/tekton/SKILL.md"
+  },
+  {
+    "id": "delivery/jenkins",
+    "name": "Jenkins",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/jenkins/SKILL.md"
+  },
+  {
+    "id": "delivery/github-actions",
+    "name": "GitHub Actions",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/github-actions/SKILL.md"
+  },
+  {
+    "id": "delivery/argo-cd",
+    "name": "Argo CD",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/argo-cd/SKILL.md"
+  },
+  {
+    "id": "delivery/flux",
+    "name": "Flux",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/flux/SKILL.md"
+  },
+  {
+    "id": "delivery/quay",
+    "name": "Quay",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/quay/SKILL.md"
+  },
+  {
+    "id": "delivery/harbor",
+    "name": "Harbor",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/harbor/SKILL.md"
+  },
+  {
+    "id": "delivery/nexus",
+    "name": "Nexus",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/nexus/SKILL.md"
+  },
+  {
+    "id": "delivery/artifactory",
+    "name": "Artifactory",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/artifactory/SKILL.md"
+  },
+  {
+    "id": "delivery/maven",
+    "name": "Maven",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/maven/SKILL.md"
+  },
+  {
+    "id": "delivery/gradle",
+    "name": "Gradle",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/gradle/SKILL.md"
+  },
+  {
+    "id": "delivery/npm",
+    "name": "npm",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/npm/SKILL.md"
+  },
+  {
+    "id": "delivery/pip",
+    "name": "pip",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/pip/SKILL.md"
+  },
+  {
+    "id": "delivery/backstage",
+    "name": "Backstage",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/backstage/SKILL.md"
+  },
+  {
+    "id": "delivery/dev-spaces",
+    "name": "Dev Spaces",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/dev-spaces/SKILL.md"
+  },
+  {
+    "id": "delivery/semantic-versioning",
+    "name": "Semantic Versioning",
+    "category": "delivery",
+    "status": "starter",
+    "path": "skills/delivery/semantic-versioning/SKILL.md"
+  },
+  {
+    "id": "operations/prometheus",
+    "name": "Prometheus",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/prometheus/SKILL.md"
+  },
+  {
+    "id": "operations/grafana",
+    "name": "Grafana",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/grafana/SKILL.md"
+  },
+  {
+    "id": "operations/opentelemetry",
+    "name": "OpenTelemetry",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/opentelemetry/SKILL.md"
+  },
+  {
+    "id": "operations/loki",
+    "name": "Loki",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/loki/SKILL.md"
+  },
+  {
+    "id": "operations/langfuse",
+    "name": "Langfuse",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/langfuse/SKILL.md"
+  },
+  {
+    "id": "operations/phoenix",
+    "name": "Phoenix",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/phoenix/SKILL.md"
+  },
+  {
+    "id": "operations/slo",
+    "name": "SLO",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/slo/SKILL.md"
+  },
+  {
+    "id": "operations/sli",
+    "name": "SLI",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/sli/SKILL.md"
+  },
+  {
+    "id": "operations/sla",
+    "name": "SLA",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/sla/SKILL.md"
+  },
+  {
+    "id": "operations/incident-management",
+    "name": "Incident Management",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/incident-management/SKILL.md"
+  },
+  {
+    "id": "operations/rca",
+    "name": "RCA",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/rca/SKILL.md"
+  },
+  {
+    "id": "operations/disaster-recovery",
+    "name": "Disaster Recovery",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/disaster-recovery/SKILL.md"
+  },
+  {
+    "id": "operations/runbooks",
+    "name": "Runbooks",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/runbooks/SKILL.md"
+  },
+  {
+    "id": "operations/finops",
+    "name": "FinOps",
+    "category": "operations",
+    "status": "starter",
+    "path": "skills/operations/finops/SKILL.md"
+  },
+  {
+    "id": "product/scrum",
+    "name": "Scrum",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/scrum/SKILL.md"
+  },
+  {
+    "id": "product/kanban",
+    "name": "Kanban",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/kanban/SKILL.md"
+  },
+  {
+    "id": "product/backlog-management",
+    "name": "Backlog Management",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/backlog-management/SKILL.md"
+  },
+  {
+    "id": "product/acceptance-criteria",
+    "name": "Acceptance Criteria",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/acceptance-criteria/SKILL.md"
+  },
+  {
+    "id": "product/risk-management",
+    "name": "Risk Management",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/risk-management/SKILL.md"
+  },
+  {
+    "id": "product/user-journeys",
+    "name": "User Journeys",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/user-journeys/SKILL.md"
+  },
+  {
+    "id": "product/design-systems",
+    "name": "Design Systems",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/design-systems/SKILL.md"
+  },
+  {
+    "id": "product/figma",
+    "name": "Figma",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/figma/SKILL.md"
+  },
+  {
+    "id": "product/markdown",
+    "name": "Markdown",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/markdown/SKILL.md"
+  },
+  {
+    "id": "product/asciidoc",
+    "name": "AsciiDoc",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/asciidoc/SKILL.md"
+  },
+  {
+    "id": "product/technical-writing",
+    "name": "Technical Writing",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/technical-writing/SKILL.md"
+  },
+  {
+    "id": "product/process-mining",
+    "name": "Process Mining",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/process-mining/SKILL.md"
+  },
+  {
+    "id": "product/requirements-traceability",
+    "name": "Requirements Traceability",
+    "category": "product",
+    "status": "starter",
+    "path": "skills/product/requirements-traceability/SKILL.md"
+  }
+]
